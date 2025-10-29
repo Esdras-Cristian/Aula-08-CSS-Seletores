@@ -1,0 +1,87 @@
+
+body { background-image: linear-gradient(to top, black , rgba(173, 0, 0, 0.836));background-attachment: fixed;
+} 
+
+h1 {
+   color: aliceblue;
+   text-align: center;
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h2 {
+  color: aliceblue;
+  text-align: center;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+p { 
+   color: aliceblue;
+   text-align: center;
+   font-size: 150%; 
+}
+
+ul{
+    list-style-type:none;
+    margin: 0%;
+    padding: 0%;
+    width: 105px;
+    background-color: black;
+    border: 1px solid #ffffff;
+}
+
+li a {
+    display: block;
+    color: rgb(216, 216, 216);
+    padding: 20%;
+    text-decoration: none;
+    text-align: center;
+    border-bottom: 1px solid #ffffff;
+}
+
+li {
+  text-align: center;
+}
+ 
+ul li a:hover {
+  background-color: #5f0000;
+}
+
+li a:hover:not(.active) {
+  background-color: #4e0101;
+  color: rgb(82, 1, 1);
+}
+
+
+.carros2 img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+table{
+    border-color: #250101da;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;   
+   
+    
+}
+.tabela1{
+  border-color: rgba(255, 228, 196, 0);
+}
+
+
+th{
+  color: aliceblue;
+}
+
+#rota66{
+  text-align: center;
+}
+.glenn{
+  text-align: center;
+}
+.carsland{
+  text-align: center;
+}
